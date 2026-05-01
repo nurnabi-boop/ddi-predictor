@@ -1,0 +1,26 @@
+# Core ML
+torch>=2.0.0
+# Install PyG via: pip install torch-geometric
+# Or: pip install pyg-lib torch-scatter torch-sparse torch-cluster torch-spline-conv torch-geometric -f https://data.pyg.org/whl/torch-2.1.0+cpu.html
+torch-geometric>=2.4.0
+
+# Classical ML
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# API
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.4.0
+
+# Data
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Molecular features (install via conda or pip)
+# conda install -c conda-forge rdkit
+# pip install rdkit
+rdkit>=2023.9.1
+
+# HTTP client (for tests)
+httpx>=0.25.0

@@ -1,0 +1,90 @@
+drug1_id,drug2_id,severity,description
+DB00682,DB00945,3,Warfarin+Aspirin: major bleeding risk - both inhibit platelet function and coagulation
+DB00682,DB01050,3,Warfarin+Ibuprofen: NSAIDs displace warfarin from plasma proteins causing severe bleeding
+DB00682,DB00788,3,Warfarin+Naproxen: significant potentiation of anticoagulant effect
+DB00682,DB00586,3,Warfarin+Diclofenac: diclofenac inhibits CYP2C9 raising warfarin plasma levels
+DB00682,DB01118,3,Warfarin+Amiodarone: amiodarone inhibits CYP2C9/2C19 causing warfarin toxicity
+DB00780,DB00472,3,Phenelzine+Fluoxetine: life-threatening serotonin syndrome - contraindicated
+DB00780,DB01104,3,Phenelzine+Sertraline: serotonin syndrome - SSRIs contraindicated with MAOIs
+DB00780,DB00193,3,Phenelzine+Tramadol: hypertensive crisis and serotonin syndrome
+DB00203,DB00727,3,Sildenafil+Nitroglycerin: severe potentially fatal hypotension - absolute contraindication
+DB00563,DB01050,3,Methotrexate+Ibuprofen: NSAIDs reduce renal clearance of methotrexate causing toxicity
+DB00563,DB00788,3,Methotrexate+Naproxen: methotrexate accumulation leading to severe toxicity
+DB00563,DB00586,3,Methotrexate+Diclofenac: severe methotrexate toxicity via renal competition
+DB01356,DB01050,3,Lithium+Ibuprofen: NSAIDs reduce lithium renal clearance causing lithium toxicity
+DB01356,DB00788,3,Lithium+Naproxen: naproxen raises lithium levels to toxic range
+DB01356,DB00586,3,Lithium+Diclofenac: diclofenac elevates lithium levels causing neurotoxicity
+DB01158,DB00945,3,Clopidogrel+Aspirin: combined antiplatelet therapy causes major bleeding without indication
+DB01118,DB00264,2,Amiodarone+Metoprolol: additive bradycardia and AV block risk
+DB00537,DB01118,2,Ciprofloxacin+Amiodarone: both prolong QT interval - risk of torsades de pointes
+DB00338,DB01158,2,Omeprazole+Clopidogrel: CYP2C19 inhibition reduces clopidogrel activation
+DB01076,DB01118,2,Atorvastatin+Amiodarone: amiodarone inhibits statin metabolism causing myopathy
+DB00472,DB00193,2,Fluoxetine+Tramadol: serotonin syndrome risk and lowered seizure threshold
+DB01104,DB00193,2,Sertraline+Tramadol: serotonin syndrome risk - use with caution
+DB00390,DB01118,2,Digoxin+Amiodarone: amiodarone raises digoxin levels to toxic range
+DB00390,DB00695,2,Digoxin+Furosemide: furosemide-induced hypokalemia potentiates digoxin toxicity
+DB00331,DB00695,2,Metformin+Furosemide: furosemide may increase metformin-associated lactic acidosis risk
+DB01234,DB00331,2,Dexamethasone+Metformin: corticosteroids cause hyperglycemia opposing metformin
+DB00537,DB00682,2,Ciprofloxacin+Warfarin: quinolones inhibit CYP1A2 increasing warfarin effect
+DB01060,DB00682,2,Amoxicillin+Warfarin: gut flora alteration reduces vitamin K increasing INR
+DB00316,DB00682,1,Paracetamol+Warfarin: high-dose paracetamol mildly elevates INR
+DB01050,DB00264,1,Ibuprofen+Metoprolol: NSAIDs blunt antihypertensive effect of beta-blockers
+DB00788,DB00264,1,Naproxen+Metoprolol: mild reduction in antihypertensive efficacy
+DB00945,DB00264,1,Aspirin+Metoprolol: low-dose aspirin generally tolerated with metoprolol
+DB00695,DB00316,1,Furosemide+Paracetamol: paracetamol may reduce diuretic effect mildly
+DB00338,DB00331,1,Omeprazole+Metformin: minor increase in metformin bioavailability
+DB01234,DB00695,1,Dexamethasone+Furosemide: additive potassium loss - monitor electrolytes
+DB01076,DB00537,1,Atorvastatin+Ciprofloxacin: minor CYP3A4 interaction - monitor for myalgia
+DB01060,DB00316,1,Amoxicillin+Paracetamol: no clinically significant interaction expected
+DB00945,DB00695,1,Aspirin+Furosemide: high-dose aspirin may reduce diuretic efficacy
+DB00682,DB00316,1,Warfarin+Paracetamol: mild INR elevation at therapeutic paracetamol doses
+DB00390,DB00537,1,Digoxin+Ciprofloxacin: ciprofloxacin may modestly increase digoxin absorption
+DB01234,DB01076,1,Dexamethasone+Atorvastatin: corticosteroids may increase statin myopathy risk mildly
+DB00945,DB00331,0,Aspirin+Metformin: no clinically significant pharmacokinetic interaction
+DB00945,DB00537,0,Aspirin+Ciprofloxacin: no significant interaction documented
+DB01050,DB01060,0,Ibuprofen+Amoxicillin: co-administration generally safe
+DB00316,DB00331,0,Paracetamol+Metformin: no significant interaction
+DB00316,DB00537,0,Paracetamol+Ciprofloxacin: no significant interaction
+DB00331,DB01076,0,Metformin+Atorvastatin: no significant pharmacokinetic interaction
+DB00331,DB01060,0,Metformin+Amoxicillin: no significant interaction
+DB00472,DB01050,0,Fluoxetine+Ibuprofen: no major pharmacokinetic interaction
+DB01104,DB00316,0,Sertraline+Paracetamol: no clinically significant interaction
+DB01104,DB00331,0,Sertraline+Metformin: no significant interaction
+DB00264,DB01076,0,Metoprolol+Atorvastatin: no significant pharmacokinetic interaction
+DB00264,DB01060,0,Metoprolol+Amoxicillin: no significant interaction
+DB00338,DB00316,0,Omeprazole+Paracetamol: no clinically significant interaction
+DB00788,DB01060,0,Naproxen+Amoxicillin: no significant interaction documented
+DB00695,DB01076,0,Furosemide+Atorvastatin: no significant pharmacokinetic interaction
+DB00695,DB01060,0,Furosemide+Amoxicillin: no clinically significant interaction
+DB00537,DB00331,0,Ciprofloxacin+Metformin: no major interaction; monitor blood glucose
+DB01076,DB00316,0,Atorvastatin+Paracetamol: no significant interaction
+DB01076,DB01060,0,Atorvastatin+Amoxicillin: no significant interaction
+DB00390,DB00331,0,Digoxin+Metformin: no significant interaction documented
+DB01234,DB01060,0,Dexamethasone+Amoxicillin: co-administration generally safe
+DB00695,DB00537,0,Furosemide+Ciprofloxacin: no major pharmacokinetic interaction
+DB00193,DB01050,0,Tramadol+Ibuprofen: no major interaction beyond additive analgesia
+DB00193,DB00331,0,Tramadol+Metformin: no significant interaction
+DB01158,DB00331,0,Clopidogrel+Metformin: no significant interaction
+DB01356,DB00331,0,Lithium+Metformin: no significant interaction
+DB01356,DB01076,0,Lithium+Atorvastatin: no clinically significant interaction
+DB01356,DB01060,0,Lithium+Amoxicillin: no significant interaction
+DB00203,DB01076,0,Sildenafil+Atorvastatin: no clinically significant interaction
+DB00203,DB00331,0,Sildenafil+Metformin: no significant interaction
+DB00780,DB00316,0,Phenelzine+Paracetamol: minor concern but generally used together
+DB00563,DB00316,0,Methotrexate+Paracetamol: no significant pharmacokinetic interaction
+DB00563,DB00331,0,Methotrexate+Metformin: no significant interaction documented
+DB00727,DB00264,0,Nitroglycerin+Metoprolol: combination used therapeutically in angina
+DB00203,DB01104,0,Sildenafil+Sertraline: no major pharmacokinetic interaction
+DB01158,DB01076,0,Clopidogrel+Atorvastatin: minor CYP3A4 competition - not clinically significant
+DB00338,DB01076,0,Omeprazole+Atorvastatin: no significant interaction
+DB00945,DB01060,0,Aspirin+Amoxicillin: no significant interaction
+DB00472,DB00331,0,Fluoxetine+Metformin: no significant interaction
+DB01234,DB00537,0,Dexamethasone+Ciprofloxacin: used together in certain infections safely
+DB00586,DB01060,0,Diclofenac+Amoxicillin: no significant pharmacokinetic interaction
+DB00390,DB01060,0,Digoxin+Amoxicillin: no major interaction
+DB01118,DB01060,0,Amiodarone+Amoxicillin: no significant pharmacokinetic interaction
+DB00538,DB00331,0,Codeine+Metformin: no significant interaction
+DB00316,DB01076,0,Paracetamol+Atorvastatin: no significant interaction
+DB00264,DB00537,0,Metoprolol+Ciprofloxacin: minor CYP2D6 interaction - monitor heart rate
+DB00945,DB00788,0,Aspirin+Naproxen: clinical concern but not DDI per se
+DB00203,DB00538,0,Sildenafil+Metoprolol: mild additive blood pressure effect - monitor

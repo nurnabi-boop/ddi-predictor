@@ -1,0 +1,14 @@
+{
+  "model_type": "RandomForest",
+  "n_estimators": 300,
+  "calibration": "sigmoid",
+  "fp_size": 1024,
+  "pair_feature_size": 3072,
+  "n_drugs": 25,
+  "n_train_samples": 69,
+  "test_accuracy": 0.8333,
+  "test_roc_auc": 0.9306,
+  "test_avg_pr": 0.8179,
+  "cv_roc_auc_mean": 0.7422,
+  "cv_roc_auc_std": 0.1498
+}
